@@ -13,27 +13,27 @@ This project leverages Python, Pandas, and Matplotlib to validate business probl
 - Convert Python outputs into business recommendations for hospital management.
 
 ## 📂 Dataset Overview
-Time Period: Jan – Apr
-Patients: 8,000+
-Cities: 6 hospital branches
-Departments: 5 major departments
-Columns: Patient demographics, admission type, doctor, waiting time, treatment cost, billing, satisfaction score
-Engineered KPIs: Collection rate, pending amount, high wait flag, low satisfaction flag
+- Time Period: Jan – Apr
+- Patients: 8,000+
+- Cities: 6 hospital branches
+- Departments: 5 major departments
+- Columns: Patient demographics, admission type, doctor, waiting time, treatment cost, billing, satisfaction score
+- Engineered KPIs: Collection rate, pending amount, high wait flag, low satisfaction flag
 
 ## 🛠️ Data Cleaning Approach
-Date Conversion: Safe parsing with invalid date flagging.
-Missing Values: Imputed using department-level medians.
-Billing: Derived billed amount from treatment cost × discount.
-Standardization: Cleaned text fields (city, department, doctor, insurance type).
-KPI Engineering: Added collection_rate, pending_amount, flags for high wait & low satisfaction.
+- Date Conversion: Safe parsing with invalid date flagging.
+- Missing Values: Imputed using department-level medians.
+- Billing: Derived billed amount from treatment cost × discount.
+- Standardization: Cleaned text fields (city, department, doctor, insurance type).
+- KPI Engineering: Added collection_rate, pending_amount, flags for high wait & low satisfaction.
 
 ## 📅 Monthly KPI Validation
 ✅ Finding: March was genuinely worse — waiting time jumped 46%, satisfaction dropped below 3.0, collection rate fell 13 points, pending payments spiked.
 
 ## 🏥 Department-Level RCA
-Emergency: Highest waiting time (68 min) + highest pending payments.
-Cardiology: Second highest waiting time (61 min) + high pending payments.
-Other Departments: Dermatology, Pediatrics, General Medicine remained stable.
+- Emergency: Highest waiting time (68 min) + highest pending payments.
+- Cardiology: Second highest waiting time (61 min) + high pending payments.
+- Other Departments: Dermatology, Pediatrics, General Medicine remained stable.
 
 ## 🎯 Problem concentrated in Emergency & Cardiology — not spread across all departments.
 ⚡ Root Cause: Emergency admissions surged in March → doctor overload → longer queues → patient dissatisfaction → delayed payments.
@@ -46,10 +46,10 @@ Other Departments: Dermatology, Pediatrics, General Medicine remained stable.
 - Real-Time Alerts when waiting time exceeds 60 minutes.
 
 ## 📊 Tools & Implementation
-Languages: Python
-Libraries: Pandas, Matplotlib
-Visualization: Power BI dashboard with 6 visuals, 5 KPI cards, 4 slicers
-Theme: Dark navy executive dashboard
+- Languages: Python
+- Libraries: Pandas, Matplotlib
+- Visualization: Power BI dashboard with 6 visuals, 5 KPI cards, 4 slicers
+- Theme: Dark navy executive dashboard
 
 ## 🎯 Key Takeaways
 - March performance decline validated across all KPIs.
